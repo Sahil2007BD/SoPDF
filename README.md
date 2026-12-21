@@ -1,57 +1,21 @@
-# SoPDF
+# SoPDF — Modern Offline Desktop PDF & Photo Suite
 
-**Your Documents. Your Device. Your Control.**
+**SoPDF v1.2** is a clean, modern, 100% local desktop suite built with **Edge WebView2 + Python/PyMuPDF**, featuring **Light Mode & Dark Mode**, a **Home Page with inline File Preview**, **50 Built-in PDF & Photo Tools**, **Global Drag & Drop**, **Live Real-Time Image Studio Preview**, and a standalone Windows executable with **zero CMD/console popup**.
 
-SoPDF is an all-in-one, privacy-focused PDF desktop application featuring **45 powerful tools** for managing, editing, converting, optimizing, securing, and automating PDF documents.
+## Download and Run
+1. Open the [latest release](https://github.com/Sahil2007BD/SoPDF/releases/latest).
+2. Download the Windows **`.exe`** file from the release assets.
+3. Double-click the downloaded file to launch SoPDF. Python and a separate app installation are not required.
 
-From simple document operations to advanced PDF processing, SoPDF brings everything together in one workspace.
+SoPDF is distributed as a Windows desktop app. Windows may need the Microsoft Edge WebView2 Runtime to be installed; it is already present on most Windows 10 and 11 systems.
 
-Designed with an offline-first approach, SoPDF gives you greater control over your documents while keeping processing local.
+## Feature Highlights (50 Tools)
+1. **Organize PDF**: Merge (thumbnails + drag-reorder), Split, Organize (visual drag-reorder grid), Rotate (live preview), Page Numbers, Crop (live preview), **PDF Reader**, **Header/Footer & Bates**, **N-Up / Handout (2/4/6 per sheet)**, **Resize PDF (A4/Letter/Legal/A3/A5)**, **Reverse / Odd-Even Pages**
+2. **Optimize PDF**: Compress, Repair, PDF to PDF/A, **Flatten PDF**, **Grayscale PDF (live preview)**, **Dark Mode / Background Tint PDF (live preview)**
+3. **Convert PDF**: PDF ↔ Word (`.docx`), PowerPoint (`.pptx`), Excel (`.xlsx`), JPG/PNG (with thumbnails + drag-reorder), HTML → PDF, PDF → Markdown (`.md`), **Extract Embedded Images**
+4. **Edit PDF**: Edit PDF (interactive canvas), Watermark (**real-time live preview**), Sign PDF, PDF Forms
+5. **PDF Security**: Unlock, Protect (AES-256), Redact (permanent removal), **Remove AI Tags & Photo Metadata**, **PDF Metadata Scrubber**
+6. **PDF Intelligence**: OCR PDF, Compare PDF, AI Summarizer, Translate PDF, **PDF to Audio (Offline TTS)**, **Deep PDF Inspector**
+7. **Workflows & Platform**: Create/Custom Workflows (**drag-reorder steps & files**), Batch PDF Processing (**drag-reorder queue**), Offline Desktop Mode, Mobile PDF Tools (LAN QR companion), Electronic Signatures Vault & SHA-256 Audit Log, Local REST API Server
+8. **Other Products**: **Image Studio (LIVE Real-Time Preview + Before/After Compare Slider + Estimated File Size + Rotate/Flip + Presets + Filters + Blur/Warmth + Live Watermark + AI Tag Stripping)**, **AI Tag Cleaner**, E-Signature Solutions, PDF Processing API, Mobile PDF Companion
 
-## ✨ Features
-
-SoPDF includes 45 fully functional tools across 8 categories:
-
-- 📑 **Organize PDF** – 8 tools
-- ⚡ **Optimize PDF** – 5 tools
-- 🔄 **Convert PDF** – 11 tools
-- 🎨 **Edit PDF** – 4 tools
-- 🔐 **PDF Security** – 5 tools
-- 🧠 **PDF Intelligence** – 4 tools
-- ⚙️ **Workflows & Platform** – 7 tools
-
-See the complete feature list below for details.
-
-[Keep the complete 45-feature list from the main README here.]
-
-## 🔒 Privacy & Offline Processing
-
-- Local-first PDF processing.
-- No mandatory document uploads.
-- Offline PDF editing and document operations.
-- Built-in metadata inspection and removal.
-- Local API integration.
-- Wi-Fi-based mobile access.
-
-## 🗺️ Future Improvements
-
-SoPDF already provides its complete 45-tool feature set. Future development will focus on:
-
-- Performance and processing optimization.
-- UI/UX refinements.
-- Improved document compatibility.
-- Expanded automation capabilities.
-- Additional platform support.
-- New productivity features.
-
-## 🤝 Contributing
-
-Contributions, suggestions, and bug reports are welcome.
-
-## 📄 License
-
-SoPDF is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
-
----
-
-**SoPDF — 45 Tools. One Powerful PDF Workspace.**
