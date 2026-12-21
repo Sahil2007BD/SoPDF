@@ -19,3 +19,12 @@ SoPDF is distributed as a Windows desktop app. Windows may need the Microsoft Ed
 7. **Workflows & Platform**: Create/Custom Workflows (**drag-reorder steps & files**), Batch PDF Processing (**drag-reorder queue**), Offline Desktop Mode, Mobile PDF Tools (LAN QR companion), Electronic Signatures Vault & SHA-256 Audit Log, Local REST API Server
 8. **Other Products**: **Image Studio (LIVE Real-Time Preview + Before/After Compare Slider + Estimated File Size + Rotate/Flip + Presets + Filters + Blur/Warmth + Live Watermark + AI Tag Stripping)**, **AI Tag Cleaner**, E-Signature Solutions, PDF Processing API, Mobile PDF Companion
 
+
+<img width="1919" height="1003" alt="image" src="https://github.com/user-attachments/assets/9b8a247b-909a-4fd4-a668-8db27f9bc024" />
+   
+<img width="1919" height="1050" alt="image" src="https://github.com/user-attachments/assets/2dae0c17-3421-4f3d-ad58-296b686f2edd" />
+
+<img width="1919" height="1007" alt="image" src="https://github.com/user-attachments/assets/62a6d11f-87f0-42f4-93fc-f5bb1e6f5cfd" />
+
+
+
